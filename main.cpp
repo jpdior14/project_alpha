@@ -1,5 +1,6 @@
+#include "greeter.hpp"
 #include <iostream>
 int main() {
-std::cout << "The workflow is improving" << std::endl;
-return 0;
+	print_message();
+	return 0;
 }
