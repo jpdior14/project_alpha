@@ -1,6 +1,8 @@
 #ifndef GREETER_HPP
 #define GREETER_HPP
 
-void print_message();
+#include <string>
+
+void greet(const std::string& name);
 
 #endif
