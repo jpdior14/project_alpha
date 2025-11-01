@@ -1,7 +1,7 @@
 # Compiler and flags
 CXX = g++
 CXXFLAGS = -Wall -Wextra -std=c++17
-
+LDFLAGS = -lfmt
 # Source files
 SRCS = main.cpp greeter.cpp
 
@@ -16,7 +16,7 @@ all: $(TARGET)
 
 # Rule to link the final executable
 $(TARGET): $(OBJS)
-	$(CXX) $(CXXFLAGS) -o $(TARGET) $(OBJS)
+	$(CXX) $(CXXFLAGS) -o $(TARGET) $(OBJS) $(LDFLAGS)
 
 # Rule to compile a .cpp file into a .o file
 %.o: %.cpp

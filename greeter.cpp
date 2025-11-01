@@ -1,6 +1,8 @@
 #include "greeter.hpp"
 #include <iostream>
+#include <fmt/core.h>
 
 void print_message() {
-	std::cout << "The project is growing." << std::endl;
+	std::string message = fmt::format("This project is now linked against an external liprary. Day {}.", 5);
+	std::cout << message << std::endl;
 }
